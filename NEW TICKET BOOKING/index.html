@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>HealthCare+ Login</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <div class="logo">🏥 HealthCare<span>+</span></div>
+    <h2>Welcome Back!</h2>
+    <p class="subtitle">Login to your healthcare account</p>
+    <form id="loginForm">
+      <div class="input-group">
+        <label>Full Name</label>
+        <input type="text" placeholder="Enter your name" required>
+      </div>
+      <div class="input-group">
+        <label>Age</label>
+        <input type="number" placeholder="Enter your age" min="1" max="120" required>
+      </div>
+      <div class="input-group">
+        <label>Password</label>
+        <input type="password" placeholder="Enter password" required>
+      </div>
+      <div class="extra">
+        <label><input type="checkbox"> Remember Me</label>
+        <a href="#">Forgot Password?</a>
+      </div>
+      <button type="submit" class="login-btn">Login →</button>
+    </form>
+  </div>
+  <script>
+    document.getElementById("loginForm").addEventListener("submit",e=>{
+      e.preventDefault();
+      alert("Login submitted successfully!");
+    });
+  </script>
+</body>
+</html>
